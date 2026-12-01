@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Портфолио: модуль «Нейросеть в роли стажёра»</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#edece8;--card:#fff;--ink:#2f3b45;--mute:#5c6b76;--btn:#4e6676;--btnink:#fff;--pill:#c4a4b0;--pillink:#2f3b45;--soft:#e3e7ea;--line:#d3d8db;--s1:#4e6676;--s2:#6e8793;--s3:#c5cbcf;--s4:#c4a4b0;--s5:#edece8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d262d;--card:#26323b;--ink:#eceae6;--mute:#a7b3bb;--btn:#eceae6;--btnink:#1d262d;--pill:#c4a4b0;--pillink:#2b2327;--soft:#2f3d47;--line:#3b4a55;--s1:#7f9aab;--s2:#6e8793;--s3:#52646f;--s4:#c4a4b0;--s5:#26323b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1d262d;--card:#26323b;--ink:#eceae6;--mute:#a7b3bb;--btn:#eceae6;--btnink:#1d262d;--pill:#c4a4b0;--pillink:#2b2327;--soft:#2f3d47;--line:#3b4a55;--s1:#7f9aab;--s2:#6e8793;--s3:#52646f;--s4:#c4a4b0;--s5:#26323b;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 16px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Montserrat,system-ui,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--ink)}
+.logo i{width:26px;height:26px;border-radius:50%;background:var(--s1);display:block;position:relative;overflow:hidden}
+.logo i:after{content:"";position:absolute;left:-8px;top:-8px;width:20px;height:20px;border-radius:50%;background:var(--s4)}
+.btns{display:flex;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;font:600 .82rem Montserrat,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.03em;text-decoration:none;border:2px solid var(--btn);color:var(--btnink);background:var(--btn)}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--pill)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:30px 0 20px}
+h1{font-size:clamp(2rem,5.4vw,3.6rem);line-height:1.28;margin:0 0 .5em;font-weight:600}
+mark{background:var(--pill);color:var(--pillink);border-radius:999px;padding:.02em .32em;margin:0 -.1em}
+.lead{color:var(--mute);max-width:34em;margin:0 0 22px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.chip{display:inline-block;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);font-size:.8rem;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.art{position:relative;max-width:420px;width:100%;justify-self:center}
+.art svg.g{display:block;width:100%;height:auto;border-radius:28px;transform:rotate(-3deg);box-shadow:0 14px 34px rgba(30,40,50,.18)}
+.g .a{fill:var(--s1)}.g .b{fill:var(--s2)}.g .c{fill:var(--s3)}.g .d{fill:var(--s4)}.g .e{fill:var(--s5)}
+.fl{position:absolute;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:10px 14px;font-size:.78rem;font-weight:600;box-shadow:0 8px 20px rgba(30,40,50,.14)}
+.f1{left:-14px;top:14%;border-radius:999px;background:var(--pill);color:var(--pillink);border-color:var(--pill)}
+.f2{right:-10px;bottom:8%;max-width:170px}.f2 span{display:block;color:var(--mute);font-weight:500}
+.badge{position:absolute;right:6%;top:-36px;width:96px;height:96px}
+.badge text{font:600 10.5px Montserrat,system-ui,sans-serif;fill:var(--ink);letter-spacing:.06em;text-transform:uppercase}
+.badge .in{fill:var(--card);stroke:var(--ink);stroke-width:1.5}
+section{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px 28px;margin:20px 0}
+h2{margin:0 0 .3em;font-size:1.35rem;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h2 span{background:var(--pill);color:var(--pillink);border-radius:999px;padding:2px 14px;font-size:.95rem}
+.why{color:var(--mute);font-size:.9rem;margin:0 0 1em}
+.sc{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:.9rem;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+tr:last-child td,tr:last-child th{border-bottom:0}
+th{background:var(--soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.box{border-radius:20px;padding:14px 16px;background:var(--soft)}
+.box b{display:inline-block;background:var(--pill);color:var(--pillink);border-radius:999px;padding:1px 12px;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}
+.todo{border:2px dashed var(--pill);border-radius:18px;padding:12px 16px;color:var(--mute);font-size:.9rem}
+ul{padding-left:1.2em;margin:.4em 0}li{margin:.35em 0}
+footer{color:var(--mute);font-size:.8rem;padding:10px 0 48px}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.links{display:none}.two{grid-template-columns:1fr}.art{margin-top:36px}section{padding:20px 18px}}
+@media (max-width:480px){.btn.o{display:none}}
+
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:10px 0;margin:6px 0 4px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.tabs a{white-space:nowrap;padding:9px 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-size:.82rem;font-weight:600}
+.tabs a[aria-current="true"]{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
+.panel{display:none}.panel.on{display:block}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);margin:0}
+ol.steps li:last-child{border:0}
+ol.steps li:before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--pill);color:var(--pillink);display:grid;place-items:center;font-weight:700}
+ol.steps small{display:block;color:var(--mute)}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:820px){.g3{grid-template-columns:1fr}}
+.card{border-radius:20px;background:var(--soft);padding:16px 18px}
+.card h3{margin:0 0 .4em;font-size:1rem}.card p{margin:.4em 0;font-size:.9rem}
+.card b.t{display:inline-block;background:var(--pill);color:var(--pillink);border-radius:999px;padding:1px 12px;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em}
+a.in{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="logo" href="#module"><i></i>портфолио</a>
+<div class="btns"><a class="btn o" href="#minitest">Мини-тест</a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfqFiwy8Vhm3r6I3ffICnDWEmX3_Uz7dfmTaS8E9Ycx_TNomQ/viewform" target="_blank" rel="noopener">Пройти тест ↗</a></div></div>
+
+<div class="hero">
+<div>
+<h1>Нейросеть <mark>в роли</mark> <mark>стажёра</mark></h1>
+<p class="lead">Учебный модуль на 1 кредит по теме «Нейросети и их использование в образовании»: три темы, задания и критерии, план по часам, схема оценивания на 100 баллов и проверенный мини-тест. Предмет «Учебный план, оценка и оценивание».</p>
+<div class="row" style="margin-top:0"><span class="chip">1. Основы нейросетей</span><span class="chip">2. Применение в образовании</span><span class="chip">3. Проверка материалов нейросети</span></div>
+<p class="lead" style="margin-top:18px;font-size:.85rem">Абдурахмонова Ю. Ф., поток 201-1 · Ташкент, 2026</p>
+</div>
+<div class="art" aria-hidden="true">
+<svg class="g" viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg">
+<svg x="0" y="0" width="120" height="120" viewBox="0 0 100 100"><rect width="100" height="100" class="e"/><circle cx="0" cy="0" r="100" class="a"/><circle cx="0" cy="50" r="50" class="b"/></svg>
+<svg x="120" y="0" width="120" height="120" viewBox="0 0 100 100"><rect width="100" height="100" class="c"/><circle cx="100" cy="100" r="100" class="d"/></svg>
+<svg x="240" y="0" width="120" height="120" viewBox="0 0 100 100"><rect width="100" height="100" class="e"/><circle cx="100" cy="0" r="100" class="b"/><circle cx="50" cy="0" r="50" class="c"/></svg>
+<svg x="0" y="120" width="120" height="120" viewBox="0 0 100 100"><rect width="100" height="100" class="d"/><circle cx="0" cy="100" r="100" class="a"/></svg>
+<svg x="120" y="120" width="120" height="120" viewBox="0 0 100 100"><rect width="100" height="100" class="e"/><circle cx="50" cy="50" r="50" class="c"/><circle cx="0" cy="0" r="50" class="a"/></svg>
+<svg x="240" y="120" width="120" height="120" viewBox="0 0 100 100"><rect width="100" height="100" class="a"/><circle cx="100" cy="50" r="50" class="c"/></svg>
+<svg x="0" y="240" width="120" height="120" viewBox="0 0 100 100"><rect width="100" height="100" class="e"/><circle cx="0" cy="0" r="100" class="c"/></svg>
+<svg x="120" y="240" width="120" height="120" viewBox="0 0 100 100"><rect width="100" height="100" class="b"/><circle cx="100" cy="100" r="100" class="e"/><circle cx="100" cy="100" r="50" class="d"/></svg>
+<svg x="240" y="240" width="120" height="120" viewBox="0 0 100 100"><rect width="100" height="100" class="e"/><circle cx="100" cy="100" r="100" class="a"/><circle cx="50" cy="50" r="38" class="d"/></svg>
+</svg>
+<div class="fl f1">Порог: 60 из 100</div>
+<div class="fl f2">Мини-тест · 10 баллов<span>текущая проверка</span></div>
+<a class="badge" href="#topics" aria-label="К плану модуля"><svg viewBox="0 0 100 100"><defs><path id="c" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text><textPath href="#c">ход работы • ход работы • ход работы •</textPath></text><circle class="in" cx="50" cy="50" r="19"/><path d="M43 57L57 43M47 43h10v10" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--ink)"/></svg></a>
+</div>
+</div>
+
+<nav class="tabs" id="tabs" aria-label="Разделы портфолио">
+<a href="#module">Модуль и ход работы</a><a href="#topics">Темы и задания</a><a href="#plan">План и часы</a><a href="#scoring">Баллы</a><a href="#minitest">Мини-тест</a><a href="#improve">Оценка и улучшение</a><a href="#access">Рефлексия и доступ</a>
+</nav>
+
+<div class="panel" id="p-module"><section>
+<h2><span>01</span>О модуле</h2>
+<p><b>Предметная область:</b> нейросети и их использование в образовании. <b>Модуль:</b> «Нейросеть в роли стажёра». Он рассчитан на будущих и действующих педагогов: студент знакомится с работой нейросетей, учится составлять запросы и проверять полученные материалы. Нужны браузер и текстовый редактор, программировать и обучать собственную модель не требуется.</p>
+<p><b>Три связанные темы:</b> 1) основы нейросетей и принципы их работы; 2) применение нейросетей в образовательной деятельности; 3) проверка и оценивание учебных материалов, созданных с помощью нейросетей.</p>
+</section>
+<section><h2><span>02</span>Ход решений</h2><p class="why">Порядок работы от выбора тем до проверки теста. Каждый шаг ведёт в нужную вкладку.</p>
+<ol class="steps">
+<li><div><b>Выбрала три последовательные темы и сформулировала цели.</b><small>Для каждой темы заданы формативное и суммативное задания, критерии и уровни по таксономии Блума. <a class="in" href="#topics">Темы и задания →</a></small></div></li>
+<li><div><b>Спланировала модуль на 30 часов.</b><small>12 аудиторных и 18 самостоятельных; больше самостоятельной работы в темах 2 и 3. <a class="in" href="#plan">План и часы →</a></small></div></li>
+<li><div><b>Составила схему оценивания на 100 баллов.</b><small>Три итоговые работы с весами 2, 3 и 5, порог освоения 60. <a class="in" href="#scoring">Баллы →</a></small></div></li>
+<li><div><b>Создала мини-тест по теме 1 и проверила его на трёх участниках.</b><small>Два закрытых и два открытых задания, 10 баллов, независимая оценка открытого ответа. <a class="in" href="#minitest">Мини-тест →</a></small></div></li>
+<li><div><b>Исправила задание 4 по итогам пробной проверки.</b><small>Формулировка теперь прямо требует пояснить пользу каждого способа. <a class="in" href="#minitest">До и после →</a></small></div></li>
+<li><div><b>Перенесла тест в Google Формы и проверила его в двух ролях.</b><small>Закрытые ответы проверяются автоматически, открытые вручную. <a class="in" href="https://docs.google.com/forms/d/e/1FAIpQLSfqFiwy8Vhm3r6I3ffICnDWEmX3_Uz7dfmTaS8E9Ycx_TNomQ/viewform" target="_blank" rel="noopener">Открыть тест ↗</a></small></div></li>
+<li><div><b>Оценила портфолио по рубрике и сравнила с независимой оценкой одногруппницы.</b><small>Нашла две доработки: результат обучения в плане и правило комментария. <a class="in" href="#improve">Оценка и улучшение →</a></small></div></li>
+<li><div><b>Нашла приоритетную проблему по мониторингу и доработала правило задания 3.</b><small>Использовала приём из PIRLS: уровни оценивания с примерами ответов. <a class="in" href="#improve">Оценка и улучшение →</a></small></div></li>
+</ol></section></div>
+
+<div class="panel" id="p-topics"><section>
+<h2><span>03</span>Темы, задания и критерии</h2>
+<p class="why">Для каждой темы: формативное задание (5 баллов) помогает исправить ответ, суммативное (10 баллов) входит в итоговую работу.</p>
+<div class="g3">
+<div class="card"><b class="t">Тема 1</b><h3>Основы нейросетей и принципы их работы</h3>
+<p><b>Цель.</b> Объяснять базовую структуру нейросети, анализировать схему её работы и обосновывать применение в учебных задачах.</p>
+<p><b>Формативное: «Верно или неверно?»</b> Оценить четыре утверждения об обучении распознаванию рюкзаков и пеналов, исправить два ошибочных и объяснить. Критерии: 2 + 2 + 1.</p>
+<p><b>Суммативное: «Как нейросеть учится распознавать предметы?»</b> Расставить пять этапов, назвать вход и выход, объяснить причину ошибки на размытой фотографии, предложить два способа улучшения. Критерии: 4 + 4 + 2.</p></div>
+<div class="card"><b class="t">Тема 2</b><h3>Применение нейросетей в образовательной деятельности</h3>
+<p><b>Цель.</b> Проектировать педагогически обоснованные задания с помощью генеративной нейросети, проверять результат и улучшать запрос.</p>
+<p><b>Формативное.</b> Переписать запрос «Сделай тест по информатике» (адресат, тема, цель, число и тип заданий, ответы), проверить запрос коллеги по чек-листу и доработать свой. Критерии: 2 + 2 + 1.</p>
+<p><b>Суммативное.</b> Подготовить комплект из четырёх заданий для 7 класса по теме «Устройства ввода и вывода информации»: два на понятия, два на применение, с ключами и пояснениями минимум к двум. Критерии: 4 + 4 + 2.</p></div>
+<div class="card"><b class="t">Тема 3</b><h3>Проверка и оценивание материалов, созданных нейросетями</h3>
+<p><b>Цель.</b> Находить ошибки и ограничения в материале нейросети, проверять утверждения и принимать обоснованное решение об использовании.</p>
+<p><b>Формативное.</b> Найти три проблемы в тексте «Нейросети всегда дают правильные ответы...» и предложить исправления. Критерии: 2 + 2 + 1.</p>
+<p><b>Суммативное.</b> Разобрать рекомендацию «поручите нейросети оценивание без преподавателя»: таблица замечаний с источниками, три исправления, два правила и заключение на 2–3 предложения. Критерии: 4 + 4 + 2.</p></div>
+</div>
+<p style="margin-top:16px"><b>Уровни по таксономии Блума</b> для каждой темы: знание, понимание, применение, анализ, синтез, оценка. Например, в теме 1 это путь от называния слоёв нейросети до оценки утверждения «чем больше слоёв, тем нейросеть всегда точнее».</p>
+</section></div>
+
+<div class="panel" id="p-plan"><section>
+<h2><span>04</span>План модуля: 1 кредит = 30 часов</h2>
+<p class="why">Для каждой темы заданы действия студента, результат и способ проверки.</p>
+<div class="sc"><table>
+<tr><th>Тема и этап</th><th>Результат обучения</th><th>Ауд., ч</th><th>Сам., ч</th><th>Всего</th><th>Проверка</th></tr>
+<tr><td>1. Основы нейросетей. «Знакомство со стажёром»</td><td>Различает входные данные и результат модели, объясняет, зачем нужны обучение и проверка на новых примерах, называет вероятную причину ошибки на размытой фотографии и предлагает два способа улучшения</td><td>4</td><td>4</td><td>8</td><td>Тест, работа A (20 баллов)</td></tr>
+<tr><td>2. Применение в образовании. «Поручение стажёру»</td><td>Готовый комплект: запрос без персональных данных учащихся, четыре задания (два на понятия, два на применение), четыре ключа и пояснения минимум к двум заданиям</td><td>4</td><td>6</td><td>10</td><td>Учебный комплект, работа Б (30 баллов)</td></tr>
+<tr><td>3. Проверка материалов нейросети. «Приёмка работы»</td><td>Находит три недостатка (методический, этический, фактический), подтверждает замечания источниками, исправляет текст, формулирует два правила и заключение</td><td>4</td><td>8</td><td>12</td><td>Разбор ситуации, работа В (50 баллов)</td></tr>
+<tr><th>Итого (1 кредит)</th><th></th><th>12</th><th>18</th><th>30</th><th></th></tr>
+</table></div>
+<p><b>Почему так.</b> В темах 2 и 3 нужно составить задания, проверить источники и исправить текст, поэтому самостоятельной работы больше. Времени на короткие задания хватает; для группы с небольшим опытом распределение нужно пересмотреть после первого прохождения. Тема 2 и тема 3 используют ответ нейросети либо готовый образец, если сервис недоступен.</p>
+</section></div>
+
+<div class="panel" id="p-scoring"><section>
+<h2><span>05</span>Схема оценивания на 100 баллов</h2>
+<p class="why">Каждая итоговая работа сначала оценивается из 10 баллов, затем умножается на вес.</p>
+<div class="sc"><table>
+<tr><th>Работа</th><th>Критерии (максимум)</th><th>Вес</th><th>Итого</th></tr>
+<tr><td>A, тема 1</td><td>порядок и назначение этапов 8; вход, выход, причина ошибки 8; способы улучшения 4</td><td>× 2</td><td>20</td></tr>
+<tr><td>Б, тема 2</td><td>полнота запроса 12; соответствие комплекта цели 12; проверка и обратная связь 6</td><td>× 3</td><td>30</td></tr>
+<tr><td>В, тема 3</td><td>выявление недостатков 20; исправления и проверка 20; правила и вывод 10</td><td>× 5</td><td>50</td></tr>
+<tr><th colspan="3">Итого</th><th>100</th></tr>
+</table></div>
+<p><b>Порог освоения:</b> 60 баллов. Без работы В набрать 60 нельзя: A и Б вместе дают максимум 50. Больше всего баллов отведено проверке и исправлению материалов нейросети.</p>
+<p><b>Какой результат проверяет каждая работа.</b> Работа A проверяет результат темы 1, работа Б результат темы 2, работа В результат темы 3; формулировки результатов даны во вкладке <a class="in" href="#plan">«План и часы»</a>.</p>
+<p><b>Что не входит в сумму.</b> Формативные задания и мини-тест помогают исправить ответ, баллов в 100 они не добавляют. За посещаемость баллов нет. Кредит показывает нагрузку (30 ч), баллы показывают результат.</p>
+<p><b>Проверка схемы на трёх вымышленных студентах:</b></p>
+<div class="sc"><table>
+<tr><th>Студент</th><th>A + Б + В</th><th>Итого</th><th>Решение</th></tr>
+<tr><td>Малика</td><td>18 + 27 + 45</td><td>90</td><td>освоен</td></tr>
+<tr><td>Тимур</td><td>14 + 21 + 25</td><td>60</td><td>освоен, ровно на пороге</td></tr>
+<tr><td>Сардор</td><td>20 + 27 + 10</td><td>57</td><td>не освоен, не хватило 3 баллов; при пересдаче баллы A и Б сохраняются</td></tr>
+</table></div>
+</section></div>
+
+<div class="panel" id="p-minitest"><section>
+<h2><span>06</span>Мини-тест по теме 1</h2>
+<p class="why">Текущая проверка, 10 баллов. В сумму 100 баллов не входит.</p>
+<p><b>Результат обучения.</b> Студент различает входные данные и результат нейросети, объясняет, зачем нужны обучение и проверка на новых примерах, называет причину ошибки на размытой фотографии и предлагает два способа улучшения.</p>
+<div class="sc"><table>
+<tr><th>Признак освоения</th><th>Задание</th><th>Проверка</th><th>Баллы</th></tr>
+<tr><td>Различает вход и результат</td><td>1, выбор пары</td><td>автоматически, ключ Б</td><td>2</td></tr>
+<tr><td>Знает, что проверять нужно на новых примерах</td><td>2, выбор фотографий</td><td>автоматически, ключ В</td><td>2</td></tr>
+<tr><td>Объясняет назначение обучения и проверки</td><td>3, открытый ответ</td><td>вручную, по 1 баллу за этап</td><td>до 2</td></tr>
+<tr><td>Объясняет ошибку и предлагает улучшения</td><td>4, открытый ответ</td><td>вручную: причина 1, способы 2, польза 1</td><td>до 4</td></tr>
+</table></div>
+<p style="margin-top:14px"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfqFiwy8Vhm3r6I3ffICnDWEmX3_Uz7dfmTaS8E9Ycx_TNomQ/viewform" target="_blank" rel="noopener">Открыть тест в Google Формах ↗</a></p>
+<h3 style="margin-top:26px">Задание 4: до и после</h3>
+<div class="two">
+<div class="box"><b>Было</b><br>Назовите одну возможную причину ошибки и предложите два разных способа улучшить работу нейросети. Ответ напишите в двух-четырёх предложениях.</div>
+<div class="box"><b>Стало</b><br>Назовите одну возможную причину ошибки и кратко объясните её. Предложите два разных способа улучшить работу нейросети и поясните, чем поможет каждый из них. Ответ напишите в двух-четырёх предложениях.</div>
+</div>
+<p><b>Причина.</b> В критериях за пояснение пользы способов начислялся балл, а в вопросе этого требования не было: участник мог выполнить инструкцию полностью и потерять балл.</p>
+<p><b>Правило комментария (добавлено после проверки).</b> У1 и У3 получили одинаковые 3 из 4, хотя У1 не пояснил пользу способов, а У3 пояснил один. Поэтому в комментарии проверяющий теперь указывает, сколько способов пояснено (0, 1 или 2 из 2); сам балл за пояснение по-прежнему ставится только при пояснении обоих. Баллы не меняются: мини-тест остаётся текущей проверкой и в сумму 100 баллов не входит, а его комментарий направляет студента к критериям A2 (причина ошибки) и A3 (способы улучшения) работы A. Правило оценивания задания 3 тоже доработано: <a class="in" href="#improve">Оценка и улучшение →</a></p>
+<h3 style="margin-top:22px">Что показала проверка на трёх участниках</h3>
+<div class="sc"><table>
+<tr><th>Участник</th><th>З1</th><th>З2</th><th>З3</th><th>З4</th><th>Всего</th><th>Затруднение</th></tr>
+<tr><td>У1</td><td>2</td><td>2</td><td>2</td><td>3</td><td>9</td><td>нет пояснения пользы способов</td></tr>
+<tr><td>У2</td><td>2</td><td>2</td><td>0</td><td>1</td><td>5</td><td>общие объяснения этапов, один способ</td></tr>
+<tr><td>У3</td><td>2</td><td>2</td><td>1</td><td>3</td><td>8</td><td>не объяснена роль новых фото, польза одного способа</td></tr>
+</table></div>
+<p><b>Независимая оценка.</b> Ответ У2 на задание 3 я оценила в 0 из 2, вторая проверяющая в 1,5. Расхождение возникло из-за того, что она засчитала первый этап и часть второго. Критерий остаётся прежним: балл ставится за объяснение, чему учится нейросеть и что показывает проверка.</p>
+<p><b>Что можно утверждать.</b> Закрытые задания у всех трёх участников выполнены верно, а труднее всего было пояснить зачем нужны новые примеры и польза улучшений. <b>Чего нельзя утверждать.</b> По трём работам нельзя судить о сложности теста для всей группы и о том, как одинаково разные проверяющие применяют критерии.</p>
+<h3 style="margin-top:22px">Пробная проверка в Google Формах</h3>
+<p>Пробный ответ записан, итог после ручной оценки заданий 3 и 4 составил 8 из 10 баллов. Для получения результата форма запрашивает адрес электронной почты, подтверждённый входом в аккаунт Google.</p>
+<div class="sc"><table>
+<tr><th>Что проверялось</th><th>Результат</th></tr>
+<tr><td>Доступ по ссылке</td><td>Форма открылась, после отправки показано «Ответ записан»; нужен вход в аккаунт Google</td></tr>
+<tr><td>Запись результата</td><td>В списке ответов появилась запись: 1 ответ</td></tr>
+<tr><td>Закрытая часть</td><td>Задание 1: 2 из 2, задание 2: 0 из 2, всего 2 из 4</td></tr>
+<tr><td>Открытая часть</td><td>Оценена вручную: задание 3: 2 из 2, задание 4: 4 из 4</td></tr>
+<tr><td>Итог</td><td>2 + 0 + 2 + 4 = 8, в форме 8 из 10</td></tr>
+<tr><td>Вид участника</td><td>Виден итог 8/10, баллы по заданиям и пояснение к заданию 2</td></tr>
+</table></div>
+</section></div>
+
+<div class="panel" id="p-improve"><section>
+<h2><span>07</span>Оценка портфолио по рубрике</h2>
+<p class="why">Рубрика из четырёх признаков, уровни 0, 1 и 2 балла, максимум 8. Оценки даны для версии до доработки; доработки внесены в эту версию.</p>
+<div class="sc"><table>
+<tr><th>Признак</th><th>Я</th><th>Одногруппница</th><th>Что показала оценка</th><th>Что внесено</th></tr>
+<tr><td>Полнота материалов</td><td>2</td><td>2</td><td>Есть план, два варианта задания 4, схема оценивания, рефлексия, ссылка на тест и доступ</td><td>Без изменений</td></tr>
+<tr><td>Связь с результатом обучения</td><td>1</td><td>1</td><td>Результат обучения был показан только в «Мини-тесте»; в плане не прописан</td><td>В таблицу плана добавлен столбец «Результат обучения»; во вкладке «Баллы» указано, какой результат проверяет каждая работа</td></tr>
+<tr><td>Обоснованность изменений</td><td>1</td><td>2</td><td>Расхождение: одногруппница опиралась на формулировки до и после и причину; я учла, что правило комментария не показано, а для 2 баллов нужны все изменения</td><td>Во вкладке «Мини-тест» добавлено правило комментария</td></tr>
+<tr><td>Понятность структуры</td><td>2</td><td>2</td><td>Вкладки и шесть шагов со ссылками; доступ описан</td><td>Без изменений, добавлены два шага</td></tr>
+<tr><th>Итого из 8</th><th>6</th><th>7</th><th></th><th></th></tr>
+</table></div>
+</section>
+<section>
+<h2><span>08</span>Мониторинг и приоритетная проблема</h2>
+<p class="why">Данные трёх участников исходной бумажной версии мини-теста (до исправления задания 4).</p>
+<div class="sc"><table>
+<tr><th>Зад.</th><th>Макс.</th><th>Полный балл</th><th>У1 / У2 / У3</th><th>Где возникла трудность</th><th>Исправление</th></tr>
+<tr><td>1</td><td>2</td><td>3 из 3</td><td>2 / 2 / 2</td><td>Трудностей не выявлено</td><td>Не требуется</td></tr>
+<tr><td>2</td><td>2</td><td>3 из 3</td><td>2 / 2 / 2</td><td>Трудностей не выявлено</td><td>Не требуется</td></tr>
+<tr><td>3</td><td>2</td><td>1 из 3</td><td>2 / 0 / 1</td><td>У2: общие объяснения, не сказано, чему учится нейросеть и что показывает проверка; У3: не объяснено, зачем проверять на новых снимках</td><td>Правило доработано (раздел 09)</td></tr>
+<tr><td>4</td><td>4</td><td>0 из 3</td><td>3 / 1 / 3</td><td>У1: польза способов не объяснена; У3: объяснена польза одного способа; У2: причина не названа, один способ</td><td>Формулировка исправлена, добавлено правило комментария</td></tr>
+</table></div>
+<p><b>Исправленная версия отдельно.</b> Цифровая версия, один пробный ответ автора: задание 1 — 2/2, задание 2 — 0/2 (неверный вариант выбран намеренно), задание 3 — 2/2, задание 4 — 4/4, итого 8/10. Это проверка работы формы, а не данные об освоении, поэтому с таблицей выше её не сравниваю.</p>
+<p><b>Приоритет: задание 3.</b> Оно прямо соответствует результату обучения темы 1 (объясняет, зачем нужны обучение и проверка на новых примерах); полный балл получил один участник из трёх; исправление не было внесено; эта идея нужна для критерия A1 работы A. Ограничения: три участника, бумажная версия, один проверяющий.</p>
+</section>
+<section>
+<h2><span>09</span>Приём из PIRLS: правило задания 3 до и после</h2>
+<p class="why">Источник: IEA, TIMSS &amp; PIRLS International Study Center. Mullis I. V. S., Martin M. O. <a class="in" href="https://elvis.bc.edu/publications/pirls/2016-methods/pdf/P16_ItemWritingGuidelines.pdf" target="_blank" rel="noopener">PIRLS 2016 Item Writing Guidelines ↗</a>. Приём: описание уровней оценивания с примерами ответов, включая расплывчатые ответы нулевого уровня.</p>
+<div class="two">
+<div class="box"><b>Было</b><br><i>2 балла:</i> объяснены оба этапа: на подписанных фотографиях нейросеть учится различать категории, а проверка на других фотографиях показывает, справляется ли она с новым.<br><i>1 балл:</i> верно объяснён только один этап.<br><i>0 баллов:</i> ответа нет, оба этапа объяснены неверно или есть только общие слова вроде «чтобы работало лучше».<br><i>Обратная связь:</i> какой этап нужно пояснить.</div>
+<div class="box"><b>Стало</b><br><i>2 балла:</i> есть два элемента: (а) на подписанных фото нейросеть учится связывать признаки изображения с названием категории; (б) проверка на новых фото показывает, справляется ли она с тем, чего не видела, а не просто запомнила обучающие снимки. Допустим близкий по смыслу пересказ.<br><i>1 балл:</i> есть один элемент.<br><i>0 баллов:</i> ответ расплывчатый или повторяет вопрос. Примеры: «чтобы работала лучше»; «нейросети нужны данные для дальнейшей работы»; «проверка нужна для правильной проверки».<br><i>Баллы:</i> только целые 0, 1, 2.<br><i>Обратная связь:</i> «Обучение: … Проверка: … Добавьте: …».</div>
+</div>
+<p><b>Проверка на одном ответе.</b> Ответ У2 по новому правилу получает 0 баллов: первая часть расплывчатая, вторая повторяет вопрос. Оценка второго проверяющего 1,5 по правилу невозможна, так как баллы целые.</p>
+<p><b>Ограничения.</b> Результаты трёх участников нельзя сравнивать с PIRLS: это исследование читательской грамотности четвероклассников с репрезентативными выборками. Из него взят только приём построения руководства по оцениванию. Новое правило проверено на одном ответе, повторная независимая проверка не проводилась.</p>
+</section></div>
+
+<div class="panel" id="p-access"><section>
+<h2><span>10</span>Рефлексия</h2>
+<p>Пробная проверка показала, что участник может выполнить инструкцию задания 4 буквально и всё равно потерять балл: в критериях требовалось пояснить пользу способов, а в вопросе об этом не говорилось. Я добавила эту просьбу в формулировку, и теперь полный ответ виден заранее.</p>
+<p>Сравнение У1 и У3 показало, что одинаковые 3 из 4 скрывают разное: У1 не пояснил пользу способов, У3 пояснил один. Поэтому комментарий к баллу должен называть, какую часть ответа нужно доработать.</p>
+<p>Пробное прохождение в Google Формах показало, что закрытые задания проверяются автоматически, а итоговый балл складывается только после ручной оценки открытых ответов (в пробной попытке итог составил 8 из 10). Поэтому критерии заданий 3 и 4 должны позволять поставить балл без догадок, а комментарий к ним должен указывать, что именно доработать.</p>
+<p>Оценка портфолио по рубрике и независимая оценка одногруппницы показали, что структура и материалы у меня полные, но план не был прямо связан с результатом обучения, а правило комментария не было показано. Обе доработки внесены в эту версию. Мониторинг показал, что приоритетная проблема находится в задании 3, и я доработала его правило оценивания приёмом из PIRLS.</p>
+</section>
+<section id="access"><h2><span>11</span>Доступ и защита данных</h2>
+<ul>
+<li>Портфолио размещено на GitHub Pages и открыто для просмотра по ссылке, только для чтения. Редактировать его может только автор.</li>
+<li>В форме ответы видит только владелец; права редактирования никому не выданы. Чтобы получить результат, участник входит в аккаунт Google, адрес почты записывается в ответ и виден только владельцу формы.</li>
+<li>В пробной проверке нет фамилий: участники обозначены У1, У2, У3, здесь размещены только обезличенные фрагменты текстом.</li>
+<li>Фотографии заполненных бланков и переписка в портфолио не включены.</li>
+</ul></section></div>
+<footer>Материалы подготовлены для задания 4 по предмету «Учебный план, оценка и оценивание».</footer>
+</div>
+<script>
+(function(){var n=['module','topics','plan','scoring','minitest','improve','access'],P=n.map(function(k){return document.getElementById('p-'+k)}),T=[].slice.call(document.querySelectorAll('#tabs a'));
+function show(f){var h=location.hash.slice(1);if(n.indexOf(h)<0)h='module';P.forEach(function(p,i){p.classList.toggle('on',n[i]===h)});T.forEach(function(a,i){a.setAttribute('aria-current',n[i]===h?'true':'false')});if(f)document.getElementById('tabs').scrollIntoView({block:'start'})}
+window.addEventListener('hashchange',function(){show(true)});show(false)})();
+</script>
+</body>
+</html>
